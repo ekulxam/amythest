@@ -15,6 +15,5 @@ public class AmysAmethyst implements ModInitializer {
 	public void onInitialize() {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
-
 	}
 }

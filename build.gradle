@@ -35,6 +35,12 @@ dependencies {
 	
 }
 
+loom {
+    runConfigs.forEach {
+        it.ideConfigGenerated(true)
+    }
+}
+
 processResources {
 	inputs.property "version", project.version
 

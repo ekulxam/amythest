@@ -146,7 +146,7 @@ public class AmethystTridentItem extends Item implements ProjectileItem {
 	}
 
 	private static boolean isAboutToBreak(ItemStack stack) {
-		return stack.getDamage() >= stack.getMaxDamage() - 10;
+		return stack.isDamageable() && stack.getDamage() >= stack.getMaxDamage() - 10;
 	}
 
 	@Override
