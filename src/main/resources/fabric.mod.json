@@ -19,7 +19,7 @@
 			"net.amy.amythest.AmysAmethyst"
 		],
 		"client": [
-			"net.amy.amythest.AmysAmethystClient"
+          "net.amy.amythest.client.AmysAmethystClient"
 		],
 		"fabric-datagen": [
 			"net.amy.amythest.AmysAmethystDataGenerator"
